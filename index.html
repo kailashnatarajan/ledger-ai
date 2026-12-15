@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071510">
+<meta name="description" content="NammaLedger — a mobile-first finance workspace for Indian micro and small businesses.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<title>NammaLedger — Business clarity, in your pocket</title>
+<style>
+:root{--bg:#071510;--panel:#10231b;--panel2:#162e24;--line:#294638;--text:#effaf3;--muted:#a0b8a8;--mint:#8cf0bd;--mint2:#3bc98b;--gold:#f4ca78;--red:#ff8d8d;--blue:#9bc7ff;--shadow:0 18px 50px #0005}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#244a36 0,transparent 36%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1160px;margin:auto;padding:18px 18px 100px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}.brand{display:flex;gap:11px;align-items:center}.logo{width:44px;height:44px;border-radius:15px;background:linear-gradient(135deg,var(--mint),#4b9d79);display:grid;place-items:center;color:#082016;font-weight:950;font-size:20px}.brand b{font-size:18px;letter-spacing:-.5px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.top-actions{display:flex;gap:8px;align-items:center}.pill,.btn,.tab{border:1px solid var(--line);background:#11251c;color:var(--text);border-radius:12px;padding:10px 13px}.pill{font-size:12px;color:var(--mint)}.btn.primary{background:var(--mint);color:#082016;border-color:var(--mint);font-weight:800}.btn.subtle{background:transparent}.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:16px;margin-bottom:17px}.hero-main,.hero-side,.card{background:linear-gradient(145deg,#142b20,#0e1f18);border:1px solid var(--line);border-radius:22px;padding:21px;box-shadow:var(--shadow)}.eyebrow{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--mint);font-weight:800}.hero h1{font-size:clamp(27px,5vw,43px);line-height:1.08;letter-spacing:-1.7px;margin:12px 0}.hero p{color:var(--muted);max-width:620px;margin:0}.hero-side{display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(150deg,#234b36,#11271c)}.hero-side strong{font-size:29px;letter-spacing:-1px}.hero-side span{color:#c2d9c9;font-size:13px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 18px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:15px}.metric label{display:block;color:var(--muted);font-size:12px}.metric strong{display:block;font-size:clamp(19px,3vw,26px);margin:6px 0 2px;letter-spacing:-.8px}.positive{color:var(--mint)}.negative{color:var(--red)}.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:15px}.card{box-shadow:none;padding:18px}.card h2{font-size:17px;margin:0 0 4px}.sub{color:var(--muted);font-size:12px;margin:0 0 15px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.tabs{display:flex;gap:7px;overflow:auto;margin:18px 0}.tab{white-space:nowrap;padding:9px 13px;color:var(--muted)}.tab.active{background:var(--mint);border-color:var(--mint);color:#082016;font-weight:800}.view{display:none}.view.active{display:block}.rowline{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #29463899}.rowline:last-child{border:0}.rowline b{font-size:14px}.rowline small{display:block;color:var(--muted);font-size:12px}.amount{font-weight:800;white-space:nowrap}.empty{color:var(--muted);text-align:center;padding:24px 8px}.field{display:grid;gap:6px;margin:11px 0}.field label{font-size:12px;color:var(--muted)}input,select,textarea{width:100%;padding:12px;border-radius:11px;border:1px solid var(--line);background:#091a12;color:var(--text);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--mint2)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.hint{background:#172f24;border:1px solid #315641;border-radius:13px;padding:12px;color:#c4ddcc;font-size:12px;margin:12px 0}.result{background:#0a1a12;border:1px solid var(--line);padding:15px;border-radius:14px;margin-top:12px}.result strong{font-size:22px}.tag{font-size:10px;padding:4px 8px;border:1px solid var(--line);border-radius:99px;color:var(--mint);white-space:nowrap}.source{font-size:12px;color:var(--blue);text-decoration:none}.source:hover{text-decoration:underline}.scanbox{border:1px dashed #47765b;border-radius:15px;padding:20px;text-align:center;background:#0a1b12}.scanbox input{max-width:100%}.preview{max-width:100%;max-height:260px;object-fit:contain;border-radius:12px;margin-top:12px}.check{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid #29463888}.check input{width:auto;margin-top:5px}.check span{font-size:13px}.footer{margin-top:20px;color:var(--muted);font-size:11px;text-align:center}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--mint);color:#082016;padding:11px 16px;border-radius:12px;font-weight:800;box-shadow:var(--shadow);display:none;z-index:5}.smallprint{font-size:11px;color:var(--muted);line-height:1.5}.bar{height:8px;background:#294638;border-radius:20px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--mint2);width:45%}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero-side{min-height:125px}.metrics{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.shell{padding:14px 13px 90px}.hero-main,.hero-side{padding:18px}.top-actions .pill{display:none}}
+@media print{body{background:white;color:#111}.shell{max-width:none}.top,.hero,.metrics,.tabs,.no-print,.footer{display:none!important}.card{background:white;color:#111;border:0}.view{display:none!important}#invoice.view.active{display:block!important}input,select{border:0;color:#111}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top">
+  <div class="brand"><div class="logo">N</div><div><b>NammaLedger</b><small>Finance, made clearer</small></div></div>
+  <div class="top-actions"><span class="pill">INDIA • DEMO WORKSPACE</span><button class="btn subtle" id="exportTop">↓ Export</button></div>
+</header>
+<section class="hero">
+ <div class="hero-main"><div class="eyebrow">Your pocket CFO</div><h1>Know your numbers.<br><span class="positive">Grow with clarity.</span></h1><p>A mobile-first finance workspace for India's small businesses. Track money, estimate GST, organise invoices and spot cash-flow pressure — without connecting a bank account.</p><div class="actions"><button class="btn primary" data-go="ledger">+ Add transaction</button><button class="btn subtle" data-go="cfo">Ask Namma CFO ↗</button></div></div>
+ <div class="hero-side"><div><div class="eyebrow">Business pulse</div><strong id="pulse">Looking steady</strong></div><span id="pulseText">Add a few transactions to get a useful cash-flow snapshot.</span></div>
+</section>
+<section class="metrics">
+ <div class="metric"><label>Money in</label><strong id="income">₹0</strong><small class="positive">Recorded income</small></div>
+ <div class="metric"><label>Money out</label><strong id="expense">₹0</strong><small>Recorded expenses</small></div>
+ <div class="metric"><label>Net movement</label><strong id="net">₹0</strong><small>Income minus expenses</small></div>
+ <div class="metric"><label>Transactions</label><strong id="count">0</strong><small>In this device demo</small></div>
+</section>
+<nav class="tabs no-print" aria-label="Main sections">
+ <button class="tab active" data-tab="overview">Overview</button><button class="tab" data-tab="ledger">Ledger</button><button class="tab" data-tab="tax">Tax tools</button><button class="tab" data-tab="invoice">Invoice</button><button class="tab" data-tab="scan">SmartScan</button><button class="tab" data-tab="cfo">Namma CFO</button><button class="tab" data-tab="shield">UPI Shield</button>
+</nav>
+<main>
+<section class="view active" id="overview">
+ <div class="layout">
+  <div class="card"><div class="section-head"><h2>Recent activity</h2><button class="btn subtle" data-go="ledger">View ledger</button></div><p class="sub">Your latest income and expense entries.</p><div id="recent"></div></div>
+  <div class="card"><h2>Today's business brief</h2><p class="sub">Rule-based insights calculated from your saved entries.</p><div id="brief" class="hint">Your business brief will appear when you add transactions.</div><h2 style="margin-top:18px">Quick actions</h2><div class="actions"><button class="btn" data-go="tax">GST estimate</button><button class="btn" data-go="scan">Scan a receipt</button><button class="btn" data-go="invoice">Create invoice</button></div></div>
+ </div>
+ <p class="smallprint">Demo workspace: figures are stored locally in this browser. No bank, UPI or government account is connected.</p>
+</section>
+<section class="view" id="ledger">
+ <div class="layout">
+  <div class="card"><h2>Add a transaction</h2><p class="sub">Record business income or expenses manually.</p>
+   <div class="formgrid"><div class="field"><label for="kind">Type</label><select id="kind"><option value="income">Income</option><option value="expense">Expense</option></select></div><div class="field"><label for="date">Date</label><input id="date" type="date"></div></div>
+   <div class="field"><label for="desc">Description</label><input id="desc" placeholder="e.g. Customer payment / electricity bill"></div>
+   <div class="formgrid"><div class="field"><label for="category">Category</label><select id="category"><option>Sales</option><option>Services</option><option>Inventory</option><option>Rent</option><option>Utilities</option><option>Travel</option><option>Salary</option><option>Other</option></select></div><div class="field"><label for="amount">Amount (₹)</label><input id="amount" type="number" min="0.01" step="0.01" placeholder="0.00"></div></div>
+   <button class="btn primary" id="addTx">Save transaction</button><div class="hint">Do not enter bank passwords, UPI PINs, card numbers or other sensitive credentials.</div>
+  </div>
+  <div class="card"><div class="section-head"><h2>Ledger</h2><button class="btn subtle" id="exportLedger">Export CSV</button></div><p class="sub">Saved only in this browser on this device.</p><div id="ledgerList"></div><div class="actions"><button class="btn subtle" id="resetDemo">Reset demo data</button></div></div>
+ </div>
+</section>
+<section class="view" id="tax">
+ <div class="layout">
+  <div class="card"><h2>GST quick estimator</h2><p class="sub">Illustrative calculation for a taxable value you enter.</p>
+   <div class="field"><label for="gstBase">Taxable amount (₹)</label><input id="gstBase" type="number" min="0" placeholder="10000"></div>
+   <div class="formgrid"><div class="field"><label for="gstRate">GST rate</label><select id="gstRate"><option value="5">5%</option><option value="12">12%</option><option value="18" selected>18%</option><option value="28">28%</option><option value="custom">Custom</option></select></div><div class="field"><label for="customRate">Custom rate (%)</label><input id="customRate" type="number" min="0" max="100" placeholder="If custom"></div></div>
+   <div class="field"><label for="supply">Supply type</label><select id="supply"><option value="intra">Within same state (CGST + SGST)</option><option value="inter">Inter-state (IGST)</option></select></div>
+   <button class="btn primary" id="calcGST">Calculate estimate</button><div class="result" id="gstResult" aria-live="polite">Enter an amount to calculate.</div>
+  </div>
+  <div class="card"><h2>Income-tax reference</h2><p class="sub">New-regime slab reference for FY 2026–27; not a tax liability calculator.</p>
+   <div id="slabs"></div>
+   <div class="hint">Final tax depends on applicable law, income type, deductions, rebate eligibility, surcharge and cess. Do not use this table alone to file a return.</div>
+   <p><a class="source" href="https://www.incometax.gov.in/" target="_blank" rel="noopener">Official Income Tax Department ↗</a></p>
+   <p><a class="source" href="https://cbic-gst.gov.in/" target="_blank" rel="noopener">CBIC GST portal ↗</a></p>
+  </div>
+ </div>
+ <p class="smallprint">GST rates vary by goods/services and classification. Verify the applicable rate, place of supply, exemptions and current notifications before invoicing or filing.</p>
+</section>
+<section class="view" id="invoice">
+ <div class="layout">
+  <div class="card no-print"><h2>Invoice builder</h2><p class="sub">Create a simple printable invoice preview.</p>
+   <div class="field"><label for="bizName">Business name</label><input id="bizName" placeholder="Your business name"></div>
+   <div class="field"><label for="customer">Bill to</label><input id="customer" placeholder="Customer / client name"></div>
+   <div class="field"><label for="item">Item or service</label><input id="item" placeholder="Description"></div>
+   <div class="formgrid"><div class="field"><label for="qty">Quantity</label><input id="qty" type="number" min="1" value="1"></div><div class="field"><label for="price">Unit price (₹)</label><input id="price" type="number" min="0" value="1000"></div></div>
+   <div class="field"><label for="invGST">GST rate</label><select id="invGST"><option value="0">0%</option><option value="5">5%</option><option value="12">12%</option><option value="18" selected>18%</option><option value="28">28%</option></select></div>
+   <button class="btn primary" id="makeInvoice">Update invoice</button>
+  </div>
+  <div class="card"><div class="section-head"><h2>Invoice preview</h2><button class="btn primary no-print" id="printInvoice">Print / Save PDF</button></div><div id="invoicePreview"><div class="empty">Fill in the invoice details and select Update invoice.</div></div></div>
+ </div>
+</section>
+<section class="view" id="scan">
+ <div class="layout">
+  <div class="card"><h2>SmartScan receipt desk</h2><p class="sub">Capture or select a receipt image for a local preview.</p>
+   <div class="scanbox"><div style="font-size:30px">▧</div><b>Choose receipt image</b><p class="sub">On supported phones, the camera may open.</p><input id="receiptFile" type="file" accept="image/*" capture="environment"><img id="receiptPreview" class="preview" alt="Receipt preview" hidden></div>
+   <div class="hint">This version previews the image locally. OCR and automatic field extraction are not connected yet. You can manually add the amount to your ledger.</div>
+  </div>
+  <div class="card"><h2>Receipt checklist</h2><p class="sub">Check the details before recording a business expense.</p>
+   <label class="check"><input type="checkbox"><span>Supplier / merchant name is visible</span></label><label class="check"><input type="checkbox"><span>Invoice date is readable</span></label><label class="check"><input type="checkbox"><span>Invoice number and item details are present</span></label><label class="check"><input type="checkbox"><span>Taxable value and tax breakup are checked</span></label><label class="check"><input type="checkbox"><span>Business purpose and payment proof are retained</span></label>
+  </div>
+ </div>
+</section>
+<section class="view" id="cfo">
+ <div class="layout">
+  <div class="card"><h2>Ask Namma CFO</h2><p class="sub">A transparent, local demo insight assistant. It does not connect to an external AI model.</p>
+   <div class="field"><label for="question">What would you like to understand?</label><textarea id="question" rows="3" placeholder="e.g. How much did I spend this month?"></textarea></div><button class="btn primary" id="askCFO">Generate insight</button>
+   <div class="result" id="answer" aria-live="polite">Try asking about expenses, income, cash flow, GST or your transactions.</div>
+  </div>
+  <div class="card"><h2>Suggested questions</h2><div id="suggestions"></div><div class="hint">The current assistant uses deterministic rules over your locally stored demo ledger. A secure server-side AI integration can be added later without exposing an API key in the browser.</div></div>
+ </div>
+</section>
+<section class="view" id="shield">
+ <div class="layout">
+  <div class="card"><h2>UPI Shield</h2><p class="sub">A safety checklist to help recognise common payment scams.</p>
+   <div class="hint">UPI Shield is educational. It does not inspect live UPI transactions or verify a payee.</div>
+   <label class="check"><input type="checkbox"><span>Never enter your UPI PIN to receive money.</span></label>
+   <label class="check"><input type="checkbox"><span>Verify the recipient name in your UPI app before paying.</span></label>
+   <label class="check"><input type="checkbox"><span>Do not scan an unknown QR code to receive a refund or prize.</span></label>
+   <label class="check"><input type="checkbox"><span>Do not share OTPs, UPI PINs or screen-sharing access.</span></label>
+   <label class="check"><input type="checkbox"><span>Confirm payment status in your own bank/UPI app, not from a screenshot.</span></label>
+   <p><a class="source" href="https://www.npci.org.in/what-we-do/upi/product-overview" target="_blank" rel="noopener">NPCI UPI safety and product information ↗</a></p>
+  </div>
+  <div class="card"><h2>Something feels wrong?</h2><p class="sub">If you suspect a cyber financial fraud in India:</p><div class="result"><strong>1930</strong><br>National Cyber Crime Helpline</div><p><a class="source" href="https://cybercrime.gov.in/" target="_blank" rel="noopener">National Cyber Crime Reporting Portal ↗</a></p><p class="smallprint">Contact your bank or payment provider immediately as well. Never share credentials with anyone claiming to help recover money.</p></div>
+ </div>
+</section>
+</main>
+<footer class="footer">NammaLedger is an independent prototype. Not affiliated with iQOO, XYRA, NPCI, any bank, GSTN or government department. Demo data only; not tax, legal or investment advice.</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const KEY='namma-ledger-v2-transactions';
+const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2}).format(Number(n)||0);
+const today=()=>new Date().toISOString().slice(0,10);
+let tx=[];
+try{tx=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(tx))tx=[]}catch(e){tx=[]}
+document.getElementById('date').value=today();
+const save=()=>localStorage.setItem(KEY,JSON.stringify(tx));
+const notify=m=>{let t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2300)};
+function totals(){let income=tx.filter(x=>x.kind==='income').reduce((s,x)=>s+x.amount,0),expense=tx.filter(x=>x.kind==='expense').reduce((s,x)=>s+x.amount,0);return{income,expense,net:income-expense}}
+function render(){
+ const t=totals();document.getElementById('income').textContent=money(t.income);document.getElementById('expense').textContent=money(t.expense);let n=document.getElementById('net');n.textContent=money(t.net);n.className=t.net<0?'negative':'positive';document.getElementById('count').textContent=tx.length;
+ let pulse=t.net<0?'Review cash flow':t.income>0?'Positive movement':'Ready to begin';document.getElementById('pulse').textContent=pulse;document.getElementById('pulseText').textContent=tx.length?`Recorded net movement is ${money(t.net)} across ${tx.length} entries.`:'Add a few transactions to get a useful cash-flow snapshot.';
+ const rows=tx.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5);document.getElementById('recent').innerHTML=rows.length?rows.map(rowHTML).join(''):'<div class="empty">No entries yet. Add your first transaction.</div>';
+ document.getElementById('ledgerList').innerHTML=tx.length?tx.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(rowHTML).join(''):'<div class="empty">Your ledger is empty.</div>';
+ document.getElementById('brief').textContent=tx.length?(t.net<0?'Expenses currently exceed recorded income. Review recurring costs and expected customer receipts.':`Recorded income is ${money(t.income)} and expenses are ${money(t.expense)}. Keep invoices and payment proofs organised.`):'Your business brief will appear when you add transactions.';
+}
+function rowHTML(x){return `<div class="rowline"><div><b>${escapeHTML(x.desc)}</b><small>${escapeHTML(x.category)} · ${x.date}</small></div><div class="amount ${x.kind==='income'?'positive':'negative'}">${x.kind==='income'?'+':'−'}${money(x.amount)}</div></div>`}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function showTab(id){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.go)));
+document.getElementById('addTx').addEventListener('click',()=>{let amount=Number(document.getElementById('amount').value),desc=document.getElementById('desc').value.trim();if(!desc||!Number.isFinite(amount)||amount<=0){notify('Enter a description and valid amount.');return}tx.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),kind:document.getElementById('kind').value,date:document.getElementById('date').value||today(),desc,category:document.getElementById('category').value,amount});save();render();document.getElementById('desc').value='';document.getElementById('amount').value='';notify('Transaction saved on this device.')});
+function csv(){let lines=[['Date','Type','Description','Category','Amount'],...tx.map(x=>[x.date,x.kind,x.desc,x.category,x.amount])];return lines.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n')}
+function downloadCSV(){let blob=new Blob([csv()],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='namma-ledger-transactions.csv';a.click();URL.revokeObjectURL(url);notify('CSV export prepared.')}
+document.getElementById('exportTop').onclick=downloadCSV;document.getElementById('exportLedger').onclick=downloadCSV;
+document.getElementById('resetDemo').onclick=()=>{if(confirm('Delete all transactions saved in this browser?')){tx=[];save();render();notify('Local ledger cleared.')}};
+document.getElementById('calcGST').onclick=()=>{let base=Number(document.getElementById('gstBase').value),sel=document.getElementById('gstRate').value,rate=sel==='custom'?Number(document.getElementById('customRate').value):Number(sel);if(!Number.isFinite(base)||base<0||!Number.isFinite(rate)||rate<0||rate>100){document.getElementById('gstResult').textContent='Enter a valid taxable amount and GST rate.';return}let tax=base*rate/100,supply=document.getElementById('supply').value,parts=supply==='intra'?`CGST: ${money(tax/2)}<br>SGST: ${money(tax/2)}`:`IGST: ${money(tax)}`;document.getElementById('gstResult').innerHTML=`<div class="smallprint">Taxable value</div><strong>${money(base)}</strong><p>${parts}</p><div class="rowline"><b>Estimated tax</b><b>${money(tax)}</b></div><div class="rowline"><b>Total including tax</b><b class="positive">${money(base+tax)}</b></div>`};
+const slabData=[['Up to ₹4,00,000','Nil'],['₹4,00,001 – ₹8,00,000','5%'],['₹8,00,001 – ₹12,00,000','10%'],['₹12,00,001 – ₹16,00,000','15%'],['₹16,00,001 – ₹20,00,000','20%'],['₹20,00,001 – ₹24,00,000','25%'],['Above ₹24,00,000','30%']];
+document.getElementById('slabs').innerHTML=slabData.map(s=>`<div class="rowline"><span>${s[0]}</span><b>${s[1]}</b></div>`).join('');
+document.getElementById('makeInvoice').onclick=()=>{let biz=document.getElementById('bizName').value.trim()||'Your Business',cust=document.getElementById('customer').value.trim()||'Customer',item=document.getElementById('item').value.trim()||'Goods / services',qty=Math.max(1,Number(document.getElementById('qty').value)||1),price=Math.max(0,Number(document.getElementById('price').value)||0),rate=Number(document.getElementById('invGST').value),base=qty*price,tax=base*rate/100;document.getElementById('invoicePreview').innerHTML=`<div style="color:#111;background:white;padding:22px;border-radius:10px"><div style="display:flex;justify-content:space-between;gap:10px"><div><h2 style="margin:0;color:#123">TAX INVOICE PREVIEW</h2><b>${escapeHTML(biz)}</b><p>Bill to: ${escapeHTML(cust)}</p></div><div style="text-align:right"><b>INVOICE</b><p>${today()}</p></div></div><hr><p>${escapeHTML(item)}</p><div style="display:flex;justify-content:space-between"><span>${qty} × ${money(price)}</span><b>${money(base)}</b></div><div style="display:flex;justify-content:space-between"><span>Illustrative GST (${rate}%)</span><b>${money(tax)}</b></div><hr><div style="display:flex;justify-content:space-between;font-size:20px"><b>Total</b><b>${money(base+tax)}</b></div><p style="font-size:11px;color:#555">Draft preview only. Add legally required supplier/customer details, GSTIN, place of supply, invoice number and other particulars before issuing a real tax invoice.</p></div>`;notify('Invoice preview updated.')};
+document.getElementById('printInvoice').onclick=()=>window.print();
+document.getElementById('receiptFile').onchange=e=>{let f=e.target.files&&e.target.files[0];if(!f)return;if(!f.type.startsWith('image/')){notify('Choose an image file.');return}let url=URL.createObjectURL(f),img=document.getElementById('receiptPreview');img.src=url;img.hidden=false};
+function answer(q){let s=q.toLowerCase(),t=totals();if(/expense|spent|cost/.test(s))return `Your recorded expenses total ${money(t.expense)} across ${tx.filter(x=>x.kind==='expense').length} expense entries. This reflects only transactions you entered in this browser.`;if(/income|sale|revenue|earn/.test(s))return `Your recorded income totals ${money(t.income)} across ${tx.filter(x=>x.kind==='income').length} income entries. This is not a bank balance.`;if(/cash|profit|net|balance/.test(s))return `Your recorded net movement is ${money(t.net)} (income ${money(t.income)} minus expenses ${money(t.expense)}). It is not accounting profit or available cash.`;if(/gst|tax/.test(s))return 'Use Tax tools for an illustrative GST estimate and the linked official portals for current rules. This demo does not prepare or file tax returns.';if(/transaction|ledger|entry/.test(s))return `There are ${tx.length} recorded entries. You can export them as a CSV from the Ledger tab.`;return 'I can summarise recorded income, expenses, net movement, transaction count and point you to the GST estimator. Try: “How much did I spend?” or “Summarise my cash flow.”'}
+document.getElementById('askCFO').onclick=()=>{let q=document.getElementById('question').value.trim();document.getElementById('answer').textContent=q?answer(q):'Type a question first.'};
+let qs=['How much did I spend?','Summarise my cash flow','How much income did I record?','How many transactions are saved?'];document.getElementById('suggestions').innerHTML=qs.map(q=>`<div class="rowline"><button class="btn subtle" style="width:100%;text-align:left" data-q="${q}">${q} ↗</button></div>`).join('');document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{document.getElementById('question').value=b.dataset.q;document.getElementById('answer').textContent=answer(b.dataset.q)});
+render();
+if('serviceWorker'in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+</script>
+</body></html>
